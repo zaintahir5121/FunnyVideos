@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VidCV | Create Your Video CV in Minutes</title>
+    <meta
+      name="description"
+      content="VidCV helps talent create a polished, shareable video CV in minutes. Build your profile, add your video pitch, and share one powerful link."
+    />
+    <meta
+      name="keywords"
+      content="video cv, video resume, job portfolio, personal branding, vidcv"
+    />
+    <meta property="og:title" content="VidCV | Build a Video CV That Gets Noticed" />
+    <meta
+      property="og:description"
+      content="Launch your video resume with a professional one-page profile. Fast, clean, and shareable."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vidcv.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#6a5cff" />
+    <link rel="canonical" href="https://vidcv.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#builder">Skip to builder</a>
+    <div class="bg-glow bg-glow--left" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a href="#home" class="brand" aria-label="VidCV home">VidCV</a>
+      <nav aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#builder">Builder</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#builder" class="btn btn--solid btn--small">Start Building</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <p class="hero__tag">Your Story. On Video. In One Link.</p>
+        <h1>Create a video CV that recruiters will actually remember.</h1>
+        <p class="hero__sub">
+          VidCV combines your profile, experience highlights, and video pitch into
+          one clean page you can share anywhere.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#builder">Create my VidCV</a>
+          <a class="btn" href="#features">See features</a>
+        </div>
+        <div class="hero__stats">
+          <article>
+            <strong>1 page</strong>
+            <span>Everything in one profile</span>
+          </article>
+          <article>
+            <strong>2 mins</strong>
+            <span>Fast setup with live preview</span>
+          </article>
+          <article>
+            <strong>100% yours</strong>
+            <span>Personal link ready to share</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="section__head">
+          <p class="eyebrow">How it works</p>
+          <h2>Simple flow, professional result</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>1) Fill your profile</h3>
+            <p>Add your headline, bio, skills, and best achievements.</p>
+          </article>
+          <article class="info-card">
+            <h3>2) Add your video</h3>
+            <p>Use a YouTube/Vimeo link or upload your file for instant preview.</p>
+          </article>
+          <article class="info-card">
+            <h3>3) Share one link</h3>
+            <p>Generate your VidCV link and send it in job applications.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section__head">
+          <p class="eyebrow">Features</p>
+          <h2>Built to look premium and perform fast</h2>
+        </div>
+        <div class="feature-list">
+          <article>
+            <h3>Live visual preview</h3>
+            <p>See your final Video CV update as you type.</p>
+          </article>
+          <article>
+            <h3>Autosave in browser</h3>
+            <p>Never lose your draft while building.</p>
+          </article>
+          <article>
+            <h3>Shareable profile URL</h3>
+            <p>Generate a unique encoded link in one click.</p>
+          </article>
+          <article>
+            <h3>Mobile responsive</h3>
+            <p>Looks great on phones, tablets, and desktop.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="builder section" id="builder" aria-labelledby="builder-title">
+        <div class="section__head">
+          <p class="eyebrow">Builder</p>
+          <h2 id="builder-title">Create your VidCV now</h2>
+        </div>
+
+        <div class="layout" id="appLayout">
+          <section class="panel panel--editor" id="editorPanel" aria-label="CV editor">
+            <h3>Profile Editor</h3>
+            <p class="muted">Fill details and watch your CV update live.</p>
+
+            <form id="builderForm">
+              <div class="form-grid">
+                <label>
+                  Full Name *
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="e.g. Aisha Khan"
+                    autocomplete="name"
+                    required
+                  />
+                </label>
+                <label>
+                  Professional Title
+                  <input
+                    type="text"
+                    name="title"
+                    placeholder="Frontend Developer"
+                    autocomplete="organization-title"
+                  />
+                </label>
+              </div>
+
+              <label>
+                Personal Tagline
+                <input
+                  type="text"
+                  name="tagline"
+                  placeholder="I build products that people love using."
+                />
+              </label>
+
+              <label>
+                About You
+                <textarea
+                  name="bio"
+                  rows="4"
+                  placeholder="Tell your story in 2-4 lines..."
+                ></textarea>
+              </label>
+
+              <div class="form-grid">
+                <label>
+                  Email
+                  <input type="email" name="email" placeholder="you@example.com" />
+                </label>
+                <label>
+                  Phone
+                  <input type="tel" name="phone" placeholder="+44 7777 123456" />
+                </label>
+              </div>
+
+              <div class="form-grid">
+                <label>
+                  Location
+                  <input type="text" name="location" placeholder="London, UK" />
+                </label>
+                <label>
+                  Accent Color
+                  <input type="color" name="accentColor" value="#6a5cff" />
+                </label>
+              </div>
+
+              <label>
+                Video URL (YouTube / Vimeo / direct video file URL)
+                <input type="url" name="videoUrl" placeholder="https://..." />
+              </label>
+
+              <label>
+                Or upload your video (local preview only)
+                <input type="file" name="videoFile" accept="video/*" />
+              </label>
+
+              <div class="form-grid">
+                <label>
+                  LinkedIn
+                  <input
+                    type="url"
+                    name="linkedin"
+                    placeholder="https://linkedin.com/in/..."
+                  />
+                </label>
+                <label>
+                  Portfolio
+                  <input
+                    type="url"
+                    name="portfolio"
+                    placeholder="https://yourportfolio.com"
+                  />
+                </label>
+              </div>
+
+              <label>
+                GitHub
+                <input type="url" name="github" placeholder="https://github.com/yourname" />
+              </label>
+
+              <label>
+                Skills (comma separated)
+                <input type="text" name="skills" placeholder="React, UI Design, Public Speaking" />
+              </label>
+
+              <label>
+                Career Highlights (one per line)
+                <textarea
+                  name="highlights"
+                  rows="4"
+                  placeholder="Built an onboarding flow that increased signups by 22%"
+                ></textarea>
+              </label>
+            </form>
+
+            <div class="actions">
+              <button type="button" class="btn btn--solid" id="exampleBtn">Load Example</button>
+              <button type="button" class="btn" id="resetBtn">Reset</button>
+              <button type="button" class="btn btn--solid" id="shareBtn">Generate Share Link</button>
+            </div>
+
+            <label>
+              Share Link
+              <div class="share-row">
+                <input
+                  id="shareLink"
+                  type="text"
+                  readonly
+                  placeholder="Click Generate Share Link..."
+                />
+                <button type="button" class="btn" id="copyBtn">Copy</button>
+              </div>
+            </label>
+
+            <p class="hint" id="statusText">
+              Tip: your progress autosaves in this browser.
+            </p>
+          </section>
+
+          <section class="panel panel--preview" aria-label="Live preview panel">
+            <h3>Live Preview</h3>
+            <article class="cv-card" id="cvCard"></article>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="section__head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions founders and candidates ask</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Can I use this without coding?</summary>
+            <p>Yes. Fill the form, add video, and copy your share link.</p>
+          </details>
+          <details>
+            <summary>Can I host this on my own domain?</summary>
+            <p>Yes. Upload these files to your VidCV domain hosting provider.</p>
+          </details>
+          <details>
+            <summary>Does it work on mobile?</summary>
+            <p>Yes, the full page and preview are fully responsive.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built for <strong>VidCV</strong> — help talent stand out with confidence.</p>
+      <p>© <span id="year"></span> VidCV. All rights reserved.</p>
+    </footer>
+
+    <noscript>
+      <div class="noscript-msg">
+        JavaScript is disabled. Please enable it to use the VidCV builder.
+      </div>
+    </noscript>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
